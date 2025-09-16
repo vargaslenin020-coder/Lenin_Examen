@@ -1,0 +1,9 @@
+<h2>Lista de Películas</h2>
+<ul>
+    {% for pelicula in peliculas %}
+    <li>{{ pelicula.titulo }} - {{ pelicula.director }} ({{ pelicula.fecha_estreno }})</li>
+    {% empty %}
+    <li>No hay películas registradas.</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'agregar_pelicula' %}">Agregar nueva película</a>
